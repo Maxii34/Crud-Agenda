@@ -256,16 +256,27 @@ const editarContacto = () => {
 
 const validacion = () => {
   let datosValidos = true;
-  if (!validarCantidadCaracteres(inputNombre, 2, 50)) {
+  if (!validarCantidadCaracteres(inputNombre, 3, 50)) {
     datosValidos = false;
   }
-  if (!validarCantidadCaracteres(inputApellido, 3, 50)) {
+  if (!validarCantidadCaracteres(inputApellido, 2, 50)) {
     datosValidos = false;
   }
   if(!validarEmail(inputEmail)) {
     datosValidos = false; 
   }
-  // todo: agregar el resto de las funciones de validacion
+  if (!validarCantidadCaracteres(inputEmpresa, 3, 50)) {
+    datosValidos = false;
+  }
+  if (!validarCantidadCaracteres(inputPuestoTrabajo, 3, 50)) {
+    datosValidos = false;
+  }
+  if (!validarCantidadCaracteres(inputDireccion, 5, 100)) {
+    datosValidos = false;
+  }
+  if (!validarCantidadCaracteres(inputNotas, 0, 400)) {
+    datosValidos = false;
+  }
   return datosValidos;
 };
 
